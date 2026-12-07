@@ -45,6 +45,6 @@ Presentation link coming soon.
 
 ## Course Reference
 
-ITS 211 – Introduction to Programming
+ITS 211-01 - Programming Language I
 
 OpenStax: Introduction to Python Programming, Chapters 1–14.
