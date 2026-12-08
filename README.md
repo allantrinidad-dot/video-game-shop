@@ -41,7 +41,7 @@ Output:
 
 ## Presentation
 
-Presentation link coming soon.
+Presentation link - https://gallaudet-my.sharepoint.com/:p:/g/personal/allan_trinidad_gallaudet_edu/cQpau52iBDpBSqVJsAe5TZzYEgUDjVcSBhgvOartmj15v4oxnQ
 
 ## Course Reference
 
